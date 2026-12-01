@@ -2,7 +2,7 @@
 
 #SBATCH -o out.post.ifi_standalone_mpas_rrfs
 #SBATCH -e out.post.ifi_standalone_mpas_rrfs
-#SBATCH -J ifi_standalone_mpas_rrfs
+#SBATCH -J ifi_standalone_mpas_rrfs_test
 #SBATCH -t 00:30:00
 #SBATCH -q batch
 #SBATCH -A rtrr
