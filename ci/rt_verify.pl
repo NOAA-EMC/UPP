@@ -17,8 +17,8 @@ use File::Basename;
 # Global Variables
 #------------------
 my $URSA_BASELINE     = '/scratch4/NAGAPE/epic/role-epic/ursa/UPP/test_suite';
-my $ORION_BASELINE    = '/work/noaa/epic/role-epic/orion/UPP';
-my $HERCULES_BASELINE = '/work/noaa/epic/role-epic/hercules/UPP';
+my $ORION_BASELINE    = '/work2/noaa/epic/role-epic/UPP/orion';
+my $HERCULES_BASELINE = '/work2/noaa/epic/role-epic/UPP/hercules';
 my $URSA_SUDO_PREFIX  = 'sudo su - role.epic -c';
 my $MSU_SUDO_PREFIX   = 'sudo -u role-epic sh -c';
 my $WORK_DIR_PATTERN  = '^work-upp-([A-Z]*)-(intel[a-z]*)$';
