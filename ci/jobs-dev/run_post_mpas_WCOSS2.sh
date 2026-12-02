@@ -38,8 +38,8 @@ postmsg "$logfile" "$msg"
 export POSTGPEXEC=${svndir}/exec/upp.x
 
 # specify forecast start time and hour
-export startdate=2026032009
-export fhr=012
+export startdate=2024052700
+export fhr=06
 export tmmark=tm00
 
 # specify your running and output directory
@@ -63,7 +63,7 @@ MODELNAME='RAPR'
 SUBMODELNAME='MPAS'
 /
 &NAMPGB
-KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,550.,525.,500.,475.,450.,425.,400.,375.,350.,325.,300.,275.,250.,225.,200.,175.,150.,125.,100.,70.,50.,30.,20.,10.,7.,5.,3.,2.,1.,
+KPO=40,PO=1013.2,1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,550.,525.,500.,475.,450.,425.,400.,375.,350.,325.,300.,275.,250.,225.,200.,175.,150.,125.,100.,75.,50.,
 /
 EOF
 
@@ -73,11 +73,11 @@ cp ${svndir}/parm/mpas/postxconfig-NT-rrfs_mpas.txt ./postxconfig-NT.txt
 cp ${svndir}/parm/params_grib2_tbl_new ./params_grib2_tbl_new
 
 # get crtm fix files
-for what in "amsre_aqua" "imgr_g11" "imgr_g12" "imgr_g13" \
+for what in "imgr_g11" "imgr_g12" "imgr_g13" \
     "imgr_g15" "imgr_mt1r" "imgr_mt2" "seviri_m10" \
     "ssmi_f13" "ssmi_f14" "ssmi_f15" "ssmis_f16" \
     "ssmis_f17" "ssmis_f18" "ssmis_f19" "ssmis_f20" \
-    "tmi_trmm" "v.seviri_m10" "imgr_insat3d" "abi_gr" \
+    "v.seviri_m10" "abi_gr" \
     "ahi_himawari8" ; do
     ln -s "${CRTM_FIX}/${what}.TauCoeff.bin" .
     ln -s "${CRTM_FIX}/${what}.SpcCoeff.bin" .

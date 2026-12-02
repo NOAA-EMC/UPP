@@ -61,13 +61,17 @@ fileName='$homedir/data_in/sfs/sfs.t${cyc}z.atmf${fhr}.nc'
 IOFORM='netcdf'
 grib='grib2'
 DateStr='${YY}-${MM}-${DD}_${HH}:00:00'
-MODELNAME='FV3R'
+MODELNAME='GFS'
 fileNameFlux='$homedir/data_in/sfs/sfs.t${cyc}z.sfcf${fhr}.nc'
 /
 &NAMPGB
 KPO=57,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,550.,525.,500.,475.,450.,425.,400.,375.,350.,325.,300.,275.,250.,225.,200.,175.,150.,125.,100.,70.,50.,40.,30.,20.,15.,10.,7.,5.,3.,2.,1.,0.7,0.4,0.2,0.1,0.07,0.04,0.02,0.01,
 /
 EOF
+
+export e1=3
+export e2=0
+export e3=31
 
 # copy fix data
 cp ${svndir}/fix/nam_micro_lookup.dat ./eta_micro_lookup.dat
