@@ -171,7 +171,7 @@ pipeline {
       environment {
         ACCNR = 'epic'
         UPP_COMPILER = 'intel'
-        NODE_PATH = '/work2/noaa/epic/UPP/jenkins-ci/orion'
+        NODE_PATH = '/work3/noaa/epic/UPP/jenkins-ci/orion'
       }
       steps {
         catchError(buildResult: 'SUCCESS', stageResult: 'FAILURE') {
