@@ -35,6 +35,10 @@ program test_dvdxdudy
     allocate(DDUDY(ista_2l:iend_2u,jsta_2l:jend_2u))
     allocate(UUAVG(ista_2l:iend_2u,jsta_2l:jend_2u))
 
+    DDVDX = 0.0
+    DDUDY = 0.0
+    UUAVG = 0.0
+
     ! Test Case 1: Typical case for grid type A without SPVAL in UWND or VWND. 
     ! Expect calculated values for DDVDX, DDUDY, & UUAVG except where dx < 1e-5 or
     ! dy < 1e-5, in which case SPVAL is expected.
