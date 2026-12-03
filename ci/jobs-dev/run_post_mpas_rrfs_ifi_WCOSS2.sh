@@ -4,7 +4,7 @@
 #PBS -e out.post.mpas_rrfs_ifi
 #PBS -N mpas_rrfs_ifi_test
 #PBS -l walltime=00:30:00
-#PBS -q dev
+#PBS -q debug
 #PBS -A GFS-DEV
 #PBS -l place=vscatter,select=2:ncpus=48
 #PBS -V
