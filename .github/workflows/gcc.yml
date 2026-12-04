@@ -9,7 +9,7 @@ defaults:
     shell: bash -leo pipefail {0}
 
 env:
-  cache_key: gcc4  # The number (#) following the cache_key "gcc" is to flush Action cache.
+  cache_key: gcc5  # The number (#) following the cache_key "gcc" is to flush Action cache.
   CC: gcc-15
   FC: gfortran-15
   CXX: g++-15
