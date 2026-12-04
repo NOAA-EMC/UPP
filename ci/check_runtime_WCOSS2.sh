@@ -35,7 +35,8 @@ for job_id in $jobid_list; do
     runtime_sec=$((etime_sec - stime_sec))
     runtime_fmt=$(date -u -d @"$runtime_sec" +%H:%M:%S)
 
-    jobname=$(qstat -x "$job_id" | awk 'FNR == 3 {print $2}')
+    #jobname=$(qstat -w -x "$job_id" | awk 'FNR == 3 {print $2}')
+    jobname=$(qstat -fx "$job_id" | awk -F' = ' '/Job_Name/ {print $2; exit}')
     runtime_b=$(grep -w "$jobname" "$runtime_log" | awk '{print $2}')
 
     printf "%-10s %-16s %-10s %s\n" "$runtime_fmt" "$jobname" "baseline:" "$runtime_b"
