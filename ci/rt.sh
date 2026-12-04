@@ -216,8 +216,8 @@ if [ $mac2 = uf ]; then # for Ursa
  module load python/3.11.7
 elif [ $mac3 = orio ] ; then
  export machine=ORION
- export homedir=${homedir:-"/work/noaa/epic/role-epic/orion/UPP"}
- export rundir=${rundir:-"/work2/noaa/stmp/$USER"}
+ export homedir=${homedir:-"/work3/noaa/epic/role-epic/UPP/orion"}
+ export rundir=${rundir:-"/work3/noaa/stmp/$USER"}
  export accnr=${accnr:-"rtrr"}
  module purge
  module use /apps/contrib/spack-stack/spack-stack-1.9.2/envs/ue-oneapi-2024.1.0/install/modulefiles/Core
@@ -228,7 +228,7 @@ elif [ $mac3 = orio ] ; then
  module load python/3.11.7
 elif [ $mac3 = herc ] ; then
  export machine=HERCULES
- export homedir=${homedir:-"/work/noaa/epic/role-epic/hercules/UPP"}
+ export homedir=${homedir:-"/work2/noaa/epic/role-epic/UPP/hercules"}
  export rundir=${rundir:-"/work2/noaa/stmp/$USER"}
  export accnr=${accnr:-"rtrr"}
  module purge
