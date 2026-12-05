@@ -17,6 +17,7 @@ set -x
 export threads=1
 export MP_LABELIO=yes
 export OMP_NUM_THREADS=$threads
+export RRFS_CMP_THREADS=8
 export APRUN="srun"
 
 echo "starting time"
@@ -122,8 +123,16 @@ if [ $err = "0" ] ; then
  else
   msg="rrfs test: your new post executable did not generate bit-identical ${filein2} as the develop branch"
   echo $msg
+ # Use separate OpenMP threading for GRIB2 baseline comparisons.
   echo " start comparing each grib record and write the comparison result to *diff files"
   echo " check these *diff files to make sure your new post only change variables which you intend to change"
+  cmp_threads=${RRFS_CMP_THREADS:-1}
+  echo "GRIB2 comparison threads: ${cmp_threads}"
+  OMP_NUM_THREADS=${cmp_threads} \
+  OMP_PLACES=cores \
+  OMP_PROC_BIND=close \
+  OMP_DYNAMIC=FALSE \
+  srun --nodes=1 --ntasks=1 --cpus-per-task=${cmp_threads} --cpu-bind=cores \
   $cmp_grib2_grib2 $homedir/data_out_$compiler/rrfs/${filein2}.${machine} ${filein2} > ${filein2}.diff
  fi
 else
