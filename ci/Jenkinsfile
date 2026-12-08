@@ -111,7 +111,7 @@ pipeline {
       }   
     }
 
-    stage('Run UPP RTs on Hercules - Intel') {
+    stage('Run UPP RTs on Hercules - oneAPI') {
       agent {
         label "hercules"
       }
@@ -121,7 +121,7 @@ pipeline {
       }
       environment {
         ACCNR = 'epic'
-        UPP_COMPILER = 'intel'
+        UPP_COMPILER = 'oneapi'
         NODE_PATH = '/work/noaa/epic/UPP/jenkins-ci/hercules'
       }
       steps {
@@ -160,7 +160,7 @@ pipeline {
       }
     } 
 
-    stage('Run UPP RTs on Orion - Intel') {
+    stage('Run UPP RTs on Orion - oneAPI') {
       agent {
         label "orion"
       }
@@ -170,7 +170,7 @@ pipeline {
       }
       environment {
         ACCNR = 'epic'
-        UPP_COMPILER = 'intel'
+        UPP_COMPILER = 'oneapi'
         NODE_PATH = '/work/noaa/epic/UPP/jenkins-ci/orion'
       }
       steps {
@@ -209,7 +209,7 @@ pipeline {
       }
     } 
 
-    stage('Run UPP RTs on Ursa - Intel') {
+    stage('Run UPP RTs on Ursa - oneAPI') {
       agent {
         label "ursa"
       }
@@ -219,56 +219,7 @@ pipeline {
       }
       environment {
         ACCNR = 'epic'
-        UPP_COMPILER = 'intel'
-        NODE_PATH = '/scratch4/NAGAPE/epic/role-epic/ursa/UPP/test_suite'
-      }
-      steps {
-        catchError(buildResult: 'SUCCESS', stageResult: 'FAILURE') {
-          cleanWs()
-          checkout scm
-          sh '''
-            echo $(pwd)
-            cd ci/
-            echo $CHANGE_ID
-            export SSH_ORIGIN=$(curl --silent https://api.github.com/repos/NOAA-EMC/UPP/pulls/$CHANGE_ID | jq -r '.head.repo.ssh_url')
-            export FORK_BRANCH=$(curl --silent https://api.github.com/repos/NOAA-EMC/UPP/pulls/$CHANGE_ID | jq -r '.head.ref')
-            ./rt.sh -a ${ACCNR} -C ${UPP_COMPILER} -r `pwd`/rundir
-            cd ../tests/logs
-            git remote -v
-            git fetch --no-recurse-submodules origin
-            git config user.email "ecc.platform@noaa.gov"
-            git config user.name "epic-cicd-jenkins"
-            echo "Ursa testing concluded..."
-            git remote -v | grep -w sshorigin > /dev/null 2>&1 && git remote remove sshorigin > /dev/null 2>&1
-            git remote add sshorigin $SSH_ORIGIN > /dev/null 2>&1
-            git pull sshorigin $FORK_BRANCH
-            git add rt.log.URSA_${UPP_COMPILER}
-            git commit -m "Jenkins RT log for URSA using ${UPP_COMPILER} compiler."
-            git push sshorigin HEAD:$FORK_BRANCH
-          '''
-        }
-      }
-      post {
-        always {
-          script {
-            formatComment("Ursa", UPP_COMPILER)
-            // Dont remove Ursa label yet, so we can run for both compilers
-          }
-        }
-      }
-    } 
-
-    stage('Run UPP RTs on Ursa - Intelllvm') {
-      agent {
-        label "ursa"
-      }
-      when {
-        beforeAgent true
-        expression { URSA_RTS == 'true' }
-      }
-      environment {
-        ACCNR = 'epic'
-        UPP_COMPILER = 'intelllvm'
+        UPP_COMPILER = 'oneapi'
         NODE_PATH = '/scratch4/NAGAPE/epic/role-epic/ursa/UPP/test_suite'
       }
       steps {
