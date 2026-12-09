@@ -67,8 +67,7 @@ ALL_TXT= \
   ./gcafs/postxconfig-NT-gcafs-f00.txt \
   ./ufschem/postxconfig-NT-gcafs.txt \
   ./ufschem/postxconfig-NT-gcafs-f00.txt \
-  ./3drtma/postxconfig-NT-3drtma_v1.txt \
-  ./3drtma/postxconfig-NT-3drtma_v2.txt \
+  ./3drtma/postxconfig-NT-3drtma.txt \
   ./arafs/postxconfig-NT-arafs.txt \
   ./aigfs/postxconfig-NT-aigfs.txt
 
@@ -122,8 +121,7 @@ postxconfig-NT-wps.txt:        postcntrl_wps.xml        post_avblflds.xml
 ./gcafs/postxconfig-NT-gcafs-f00.txt: ./gcafs/postcntrl_gcafs_f00.xml post_avblflds.xml
 ./ufschem/postxconfig-NT-gcafs.txt: ./gcafs/postcntrl_gcafs.xml post_avblflds.xml
 ./ufschem/postxconfig-NT-gcafs-f00.txt: ./gcafs/postcntrl_gcafs_f00.xml post_avblflds.xml
-./3drtma/postxconfig-NT-3drtma_v1.txt: ./3drtma/3drtma_v1_postcntrl.xml post_avblflds.xml
-./3drtma/postxconfig-NT-3drtma_v2.txt: ./3drtma/3drtma_v2_postcntrl.xml post_avblflds.xml
+./3drtma/postxconfig-NT-3drtma.txt: ./3drtma/3drtma_postcntrl.xml post_avblflds.xml
 ./arafs/postxconfig-NT-arafs.txt: ./arafs/postcntrl_arafs.xml post_avblflds.xml
 ./aigfs/postxconfig-NT-aigfs.txt: ./aigfs/postcntrl_aigfs.xml post_avblflds.xml
 

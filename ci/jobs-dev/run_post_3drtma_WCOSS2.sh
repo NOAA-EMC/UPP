@@ -69,7 +69,7 @@ EOF
 
 # copy fix data
 cp ${svndir}/parm/params_grib2_tbl_new params_grib2_tbl_new
-cp ${svndir}/parm/3drtma/postxconfig-NT-3drtma_v2.txt postxconfig-NT.txt
+cp ${svndir}/parm/3drtma/postxconfig-NT-3drtma.txt postxconfig-NT.txt
 cp ${svndir}/fix/nam_micro_lookup.dat eta_micro_lookup.dat
 
 # Run the UPP
