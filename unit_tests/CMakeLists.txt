@@ -113,6 +113,9 @@ create_test(test_icing_severity)
 create_test(test_calpw)
 create_test(test_calmict_old)
 create_test(test_calmict_new)
+create_test(test_calwxt_bourg)
+create_test(test_get_postfilename)
+create_test(test_otlift)
 
 configure_file(${PROJECT_SOURCE_DIR}/fix/hires_micro_lookup.dat
                ${CMAKE_CURRENT_BINARY_DIR}/eta_micro_lookup.dat COPYONLY)
