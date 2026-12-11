@@ -75,6 +75,7 @@ contains
         lm = ntests
         spval = 9.9e10
 
+        TWET = 0.0 
         KARR = 0.0 ! No longer used in the subroutine
 
         ! Test Case 1: Happy path 
@@ -178,6 +179,7 @@ contains
         lm = ntests
         spval = 9.9e10
 
+        TWET = 0.0 
         KARR = 0.0 ! No longer used in the subroutine
 
         ! Test Case 1: Happy path 
@@ -280,6 +282,7 @@ contains
         lm = ntests
         spval = 9.9e10
 
+        TWET = 0.0 
         KARR = 0.0 ! No longer used in the subroutine
 
         ! Test Case 1: Happy path 
