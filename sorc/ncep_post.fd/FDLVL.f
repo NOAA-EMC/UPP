@@ -925,9 +925,9 @@
                 DZ   = ZMID(I,J,L)-ZMID(I,J,L+1)
                 RDZ  = 1./DZ
                 DO N = 1, NIN
-                   if(QIN(I,J,L,N)<SPVAL) then
+                   if(QIN(I,J,L,N)>=SPVAL) then
                       QFD(I,J,IFD,N)=QIN(I,J,L+1,N)
-                   elseif(QIN(I,J,L+1,N)<SPVAL) then
+                   elseif(QIN(I,J,L+1,N)>=SPVAL) then
                       QFD(I,J,IFD,N)=QIN(I,J,L,N)
                    else
                       QFD(I,J,IFD,N) = QIN(I,J,L,N) - &
@@ -1054,9 +1054,9 @@
                  DZ   = ZMID(I,J,L)-ZMID(I,J,L+1)
                  RDZ  = 1./DZ
                  DO N = 1, NIN
-                    if(QIN(I,J,L,N)<SPVAL) then
+                    if(QIN(I,J,L,N)>=SPVAL) then
                        QFD(I,J,IFD,N)=QIN(I,J,L+1,N)
-                    elseif(QIN(I,J,L+1,N)<SPVAL) then
+                    elseif(QIN(I,J,L+1,N)>=SPVAL) then
                        QFD(I,J,IFD,N)=QIN(I,J,L,N)
                     else
                        QFD(I,J,IFD,N) = QIN(I,J,L,N) - &
