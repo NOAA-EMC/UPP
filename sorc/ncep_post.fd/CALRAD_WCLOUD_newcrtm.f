@@ -2416,7 +2416,7 @@ REAL FUNCTION EFFR(pmid,t,q,qqw,qqi,qqr,f_rimef, nlice, nrain, &
 
      END SELECT
 
- elseif(mp_opt==8 .or. mp_opt==28)then
+ elseif(mp_opt==8 .or. mp_opt==28 .or. mp_opt==88)then
 
 !  rain section
 
@@ -2504,7 +2504,7 @@ REAL FUNCTION EFFR(pmid,t,q,qqw,qqi,qqr,f_rimef, nlice, nrain, &
 
               rc = MAX(1.E-12, qqw * rho)
 
-              if (mp_opt==8) then
+              if (mp_opt==8 .or. mp_opt==88) then
                  ncc2 = nthom_nt_c
               elseif (mp_opt==28) then
                  ncc2 = MAX(1.E-6, qqnw * rho)
