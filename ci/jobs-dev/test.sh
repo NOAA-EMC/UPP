@@ -62,7 +62,7 @@ gefsv13() {
 gfs() {
    case $machine in
       ORION|HERCULES)
-         export NODES='-N 3'
+         export NODES='-N 4'
          export N_TASKS_PER_NODE='--ntasks-per-node=40'
       ;;
       URSA)
@@ -109,8 +109,8 @@ hrrr() {
 
    # Same settings for all machines, unlike most tests
    export WTIME=00:20:00
-   export NODES=2
-   export N_TASKS_PER_NODE=24
+   export NODES=3
+   export N_TASKS_PER_NODE=40
 
 }
 
@@ -143,23 +143,6 @@ mpas_hfip() {
 
 }
 
-nmmb() {
-
-   export WTIME=00:20:00
-
-   case $machine in
-      ORION|HERCULES)
-         export NODES=2
-         export N_TASKS_PER_NODE=8
-      ;;
-      URSA)
-         export NODES=7
-         export N_TASKS_PER_NODE=4
-      ;;
-   esac
-
-}
-
 rap() {
 
    export WTIME=00:20:00
@@ -187,7 +170,7 @@ rrfs() {
       ;;
       URSA)
          export N_TASKS='--ntasks 240'
-         export TASKS_PER_NODE='--tasks-per-node 48'
+         export TASKS_PER_NODE='--tasks-per-node 24'
       ;;
    esac
 
