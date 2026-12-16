@@ -143,23 +143,6 @@ mpas_hfip() {
 
 }
 
-nmmb() {
-
-   export WTIME=00:20:00
-
-   case $machine in
-      ORION|HERCULES)
-         export NODES=2
-         export N_TASKS_PER_NODE=8
-      ;;
-      URSA)
-         export NODES=7
-         export N_TASKS_PER_NODE=4
-      ;;
-   esac
-
-}
-
 rap() {
 
    export WTIME=00:20:00
