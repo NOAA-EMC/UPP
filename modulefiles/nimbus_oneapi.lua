@@ -8,13 +8,26 @@ source_sh("bash", "/opt/intel/oneapi/mpi/2021.18/env/vars.sh")
 source_sh("bash", "/opt/intel/oneapi/mkl/2026.1/env/vars.sh")
 
 prepend_path("MODULEPATH", "/opt/intel/oneapi/mpi/2021.18/etc/modulefiles/mpi")
-prepend_path("MODULEPATH", "/lfs-c1b/work/alexander_richert/stack/spack-stack/envs/nco-core-gcc-11.5.0/modules_flat/Core")
-prepend_path("MODULEPATH", "/lfs-c1b/work/alexander_richert/stack/spack-stack/envs/crtm-2.4.0.1-flags-oneapi-2026.1.0-addon/modules_flat/Core")
+prepend_path("MODULEPATH", "/lfs-c1b/work/alexander_richert/stack/spack-stack/envs/nco-sci-oneapi-2026.1.0/modules_flat/Core")
 
+load("glibc/2.34")
+load("zlib/1.3.2")
+load("zstd/1.5.7")
+load("libjpeg/3.1.3")
+load("nghttp2/1.67.1")
+load("curl/8.20.0")
+load("zstd/1.5.7")
+load("hdf5/1.14.5")
+load("netcdf-c/4.9.2")
+load("netcdf-fortran/4.6.1")
+load("git-lfs/3.7.1")
 cmake_ver=os.getenv("cmake_ver") or "3.31.11"
 load(pathJoin("cmake", cmake_ver))
 
-
+load("crtm-fix/2.4.0.1_emc")
+load("bacio/2.4.1")
+load("w3emc/2.13.0")
+load("openblas/0.3.33")
 
 local ufs_modules = {
   {["jasper"]          = "4.2.8" },
@@ -24,7 +37,7 @@ local ufs_modules = {
   {["netcdf-c"]        = "4.9.2"  },
   {["netcdf-fortran"]  = "4.6.1"  },
   {["bacio"]           = "2.4.1"  },
-  {["crtm"]            = "2.4.0.1-flagfix"},
+  {["crtm"]            = "2.4.0.1"},
   {["g2"]              = "3.5.1"  },
   {["g2tmpl"]          = "1.17.0" },
   {["ip"]              = "5.4.0"  },
