@@ -23,6 +23,7 @@
 !> 2025-09-05 | Gillian Petro  | Remove legacy satellite products: amsre (483-86), tim (488-91), and ssmi(s) TB (492-499)
 !> 2026-04-21 | Wen Meng       | Correct solar zenith angle calculation
 !> 2026-08-13 | Wen Meng       | Remove insat3d config.
+!> 2026-12-22 | Shellie Rowe   | Add support for TEMPO microphysics
 !>
 !> @author Chuang @date 2007-01-17
 !---------------------------------------------------------------------------
@@ -344,7 +345,7 @@
         n_clouds=2 ! GFS uses Zhao scheme
      else if(imp_physics==5 .or. imp_physics==85 .or. imp_physics==95)then
         n_clouds=6  ! change to 6 cloud types because microwave is sensitive to density
-     else if(imp_physics==8 .or. imp_physics==6 .or. imp_physics==2 &
+     else if(imp_physics==8 .or. imp_physics==88 .or. imp_physics==6 .or. imp_physics==2 &
         .or. imp_physics==28 .or. imp_physics==11)then
         n_clouds=5
      else
@@ -683,7 +684,7 @@
               atmosphere(1)%cloud(5)%Type = GRAUPEL_CLOUD
       	      atmosphere(1)%cloud(6)%n_layers = lm
               atmosphere(1)%cloud(6)%Type = HAIL_CLOUD
-           else if(imp_physics==8 .or. imp_physics==6 .or. imp_physics==2 .or. imp_physics==28 &
+           else if(imp_physics==8 .or. imp_physics==88 .or. imp_physics==6 .or. imp_physics==2 .or. imp_physics==28 &
             .or. imp_physics==11)then
               atmosphere(1)%cloud(1)%n_layers = lm
               atmosphere(1)%cloud(1)%Type = WATER_CLOUD
@@ -1040,7 +1041,7 @@
                                 atmosphere(1)%cloud(5)%effective_radius(k), atmosphere(1)%cloud(5)%water_content(k), &
                                 atmosphere(1)%cloud(6)%effective_radius(k), atmosphere(1)%cloud(6)%water_content(k)
 
-                          else if(imp_physics==8 .or. imp_physics==6 .or. imp_physics==2 .or. & 
+                          else if(imp_physics==8 .or. imp_physics==88 .or. imp_physics==6 .or. imp_physics==2 .or. & 
                                   imp_physics==28 .or. imp_physics==11)then
                              atmosphere(1)%cloud(1)%water_content(k)=max(0.,qqw(i,j,k)*dpovg)
                              atmosphere(1)%cloud(2)%water_content(k)=max(0.,qqi(i,j,k)*dpovg)
@@ -1588,7 +1589,7 @@
                                 atmosphere(1)%cloud(5)%effective_radius(k), atmosphere(1)%cloud(5)%water_content(k), &
                                 atmosphere(1)%cloud(6)%effective_radius(k), atmosphere(1)%cloud(6)%water_content(k)
 
-                          else if(imp_physics==8 .or. imp_physics==6 .or. imp_physics==2 .or. &
+                          else if(imp_physics==8 .or. imp_physics==88 .or. imp_physics==6 .or. imp_physics==2 .or. &
                                   imp_physics==28 .or.  imp_physics==11)then
                              atmosphere(1)%cloud(1)%water_content(k)=max(0.,qqw(i,j,k)*dpovg)
                              atmosphere(1)%cloud(2)%water_content(k)=max(0.,qqi(i,j,k)*dpovg)
@@ -2416,7 +2417,7 @@ REAL FUNCTION EFFR(pmid,t,q,qqw,qqi,qqr,f_rimef, nlice, nrain, &
 
      END SELECT
 
- elseif(mp_opt==8 .or. mp_opt==28)then
+ elseif(mp_opt==8 .or. mp_opt==28 .or. mp_opt==88)then
 
 !  rain section
 
@@ -2504,7 +2505,7 @@ REAL FUNCTION EFFR(pmid,t,q,qqw,qqi,qqr,f_rimef, nlice, nrain, &
 
               rc = MAX(1.E-12, qqw * rho)
 
-              if (mp_opt==8) then
+              if (mp_opt==8 .or. mp_opt==88) then
                  ncc2 = nthom_nt_c
               elseif (mp_opt==28) then
                  ncc2 = MAX(1.E-6, qqnw * rho)

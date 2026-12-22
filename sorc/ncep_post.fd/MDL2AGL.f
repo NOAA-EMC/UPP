@@ -21,6 +21,7 @@
 !! 2023-10-23  J Kenyon - HAILCAST output enabled in RRFS
 !! 2025-04-01  W Meng - Bug fix in HAILCAST
 !! 2026-03-27  A Stahl - Remove shared DO termination labels
+!! 2026-12-22  A Jensen - Add support for TEMPO microphysics
 !!     
 !! USAGE:    CALL MDL2P
 !!   INPUT ARGUMENT LIST:
@@ -228,7 +229,7 @@
                FACT=(ZDUM-ZMID(I,J,LL))/(ZMID(I,J,LL)-ZMID(I,J,LL-1))
 !	  
 ! KRF: Use arw/nmm output if thompson
-        if (imp_physics==8) then
+        if (imp_physics==8 .or. imp_physics==88) then
            DBZ1(I,J)=REF_10CM(I,J,LL)+(REF_10CM(I,J,LL)-REF_10CM(I,J,LL-1))*FACT
         else
            DBZ1(I,J)=DBZ(I,J,LL)+(DBZ(I,J,LL)-DBZ(I,J,LL-1))*FACT
