@@ -23,6 +23,7 @@
 !> 2025-09-05 | Gillian Petro  | Remove legacy satellite products: amsre (483-86), tim (488-91), and ssmi(s) TB (492-499)
 !> 2026-04-21 | Wen Meng       | Correct solar zenith angle calculation
 !> 2026-08-13 | Wen Meng       | Remove insat3d config.
+!> 2026-12-22 | Shellie Rowe   | Add support for TEMPO microphysics
 !>
 !> @author Chuang @date 2007-01-17
 !---------------------------------------------------------------------------

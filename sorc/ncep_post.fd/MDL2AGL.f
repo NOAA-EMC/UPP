@@ -21,6 +21,7 @@
 !! 2023-10-23  J Kenyon - HAILCAST output enabled in RRFS
 !! 2025-04-01  W Meng - Bug fix in HAILCAST
 !! 2026-03-27  A Stahl - Remove shared DO termination labels
+!! 2026-12-22  A Jensen - Add support for TEMPO microphysics
 !!     
 !! USAGE:    CALL MDL2P
 !!   INPUT ARGUMENT LIST:

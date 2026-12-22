@@ -78,6 +78,7 @@
 !!   26-07-21 | E James  | Switch PBL height from Ri-based to THV-based (MYNN) for MPAS fields PBL wind and VRATE
 !!   26-09-30 | B Blake  | Use THV-based (MYNN) PBL height for calculation of PBL wind and VRATE in RRFS
 !!   26-11-25 | E James  | Simplifying the aerosol layer height calculation
+!!   26-12-22 | A Jensen | Add support for TEMPO microphysics
 !!
 !! USAGE:    CALL MDLFLD
 !!   INPUT ARGUMENT LIST:
