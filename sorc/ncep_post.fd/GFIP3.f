@@ -2,7 +2,11 @@
 !>
 !> @brief This file contains a collection of UPP modules used to calculate icing probability from the model.
 !> 
-!
+!> ### Program history log:
+!> Date | Programmer | Comments
+!> -----|------------|---------
+!> 2026-12-22 | Anders Jensen  | Add support for TEMPO microphysics
+!>
 !------------------------------------------------------------------------
 !> @class DerivedFields
 !========================================================================
