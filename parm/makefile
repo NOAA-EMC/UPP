@@ -33,8 +33,6 @@ ALL_TXT= \
   ./wafs/postxconfig-NT-gfs-wafs.txt \
   ./wafs/postxconfig-NT-gefs-wafs.txt \
   ./sfs/postxconfig-NT-sfs.txt \
-  postxconfig-NT-NMM.txt \
-  postxconfig-NT-NGAC.txt \
   ./hafs/postxconfig-NT-hafs_ar_nosat.txt \
   ./hafs/postxconfig-NT-hafs_ar_nosat_l65.txt \
   ./hafs/postxconfig-NT-hafs_sat.txt \
@@ -87,8 +85,6 @@ clean:
 ./wafs/postxconfig-NT-gfs-wafs.txt:          ./wafs/postcntrl_gfs_wafs.xml          post_avblflds.xml
 ./wafs/postxconfig-NT-gefs-wafs.txt:        ./wafs/postcntrl_gefs_wafs.xml        post_avblflds.xml
 ./sfs/postxconfig-NT-sfs.txt:		    ./sfs/postcntrl_sfs.xml	          post_avblflds.xml
-postxconfig-NT-NMM.txt:              nam_cntrl_cmaq.xml             nam_post_avblflds.xml
-postxconfig-NT-NGAC.txt:             ngac_postcntrl.xml             ngac_post_avblflds.xml
 ./hafs/postxconfig-NT-hafs_sat.txt:          ./hafs/postcntrl_hafs_sat.xml          post_avblflds.xml
 ./hafs/postxconfig-NT-hafs_nosat.txt:        ./hafs/postcntrl_hafs_nosat.xml        post_avblflds.xml
 ./hafs/postxconfig-NT-hafs_ar_nosat.txt:     ./hafs/postcntrl_hafs_ar_nosat.xml     post_avblflds.xml
