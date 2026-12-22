@@ -119,6 +119,7 @@ create_test(test_otlift)
 create_test(test_fdlvl_mass)
 create_test(test_wetbulb)
 create_test(test_otlft)
+create_test(test_alloc_dealloc)
 
 configure_file(${PROJECT_SOURCE_DIR}/fix/hires_micro_lookup.dat
                ${CMAKE_CURRENT_BINARY_DIR}/eta_micro_lookup.dat COPYONLY)

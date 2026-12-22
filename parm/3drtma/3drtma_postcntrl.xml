@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <postxml>
     <paramset>
-    <datset>WRFTWO</datset>
+    <datset>POSTTWO</datset>
     <grid_num>4</grid_num>
     <sub_center>ncep_emc</sub_center>
     <version_no>v2003</version_no>
@@ -66,6 +66,11 @@
        <param>
           <shortname>LAI_ON_SURFACE</shortname>
           <scale>-3.0</scale>
+       </param>
+
+       <param>
+          <shortname>SOTYP_ON_SURFACE</shortname>
+          <scale>3.0</scale>
        </param>
 
        <param>
@@ -136,6 +141,11 @@
        <param>
            <shortname>GSD_ACM_SNOD_ON_SURFACE</shortname>
            <scale>5.0</scale>
+       </param>
+
+       <param>
+           <shortname>SDEN_ON_SURFACE</shortname>
+           <scale>6.0</scale>
        </param>
 
        <param>
@@ -228,11 +238,6 @@
        </param>
 
        <param>
-           <shortname>GSD_MIXR_ON_LFC</shortname>
-           <scale>6.0</scale>
-       </param>
-
-       <param>
            <shortname>PLPL_ON_SPEC_PRES_ABOVE_GRND</shortname>
            <table_info>NCEP</table_info>
            <level>25500.</level>
@@ -314,7 +319,12 @@
            <shortname>BUCKET_GRAUPEL_ON_SURFACE</shortname>
            <scale>6.0</scale>
        </param>
-
+<!--
+       <param>
+           <shortname>BUCKET_HAIL_ON_SURFACE</shortname>
+           <scale>3.0</scale>
+       </param>
+-->
        <param>
            <shortname>GSD_CSNOW_ON_SURFACE</shortname>
            <scale>1.0</scale>
@@ -341,23 +351,47 @@
        </param>
 
        <param>
-           <shortname>HGT_ON_CLOUD_CEILING</shortname>
-           <scale>-3.0</scale>
+           <shortname>MAX_PRATE_ON_SURFACE</shortname>
+           <scale>3.0</scale>
+       </param>
+          
+       <param>
+          <shortname>MAX_PRATE_1MIN_ON_SURFACE</shortname>
+          <scale>3.0</scale>
+       </param>
+       
+       <param>
+          <shortname>MAX_PRATE_5MIN_ON_SURFACE</shortname>
+          <scale>3.0</scale>
+       </param>
+
+       <param>
+          <shortname>MAX_PRATE_10MIN_ON_SURFACE</shortname>
+          <scale>3.0</scale>
        </param>
 
        <param>
            <shortname>GSD_HGT_ON_CLOUD_CEILING</shortname>
-           <fixed_sfc1_type>cloud_base</fixed_sfc1_type>
            <scale>-3.0</scale>
        </param>
 
        <param>
-            <shortname>GSD_HGT_ON_CLOUD_BASE</shortname>
+           <shortname>GSD_EXP_CEILING</shortname>
+           <scale>-3.0</scale>
+       </param>
+
+       <param>
+           <shortname>GSD_EXP_CEILING_2</shortname>
+           <scale>-3.0</scale>
+       </param>
+
+       <param>
+            <shortname>HGT_ON_CLOUD_BASE</shortname>
             <scale>-3.0</scale>
        </param>
 
        <param>
-           <shortname>GSD_HGT_ON_CLOUD_TOP</shortname>
+           <shortname>HGT_ON_CLOUD_TOP</shortname>
            <scale>-3.0</scale>
        </param>
 
@@ -368,7 +402,6 @@
 
        <param>
            <shortname>REFC_ON_ENTIRE_ATMOS</shortname>
-           <table_info>NCEP</table_info> 
            <scale>-4.0</scale>
        </param>
 
@@ -382,13 +415,11 @@
 
        <param>
            <shortname>MAX_REF_ON_ISOTHERMAL_-10C</shortname>
-           <table_info>NCEP</table_info>
            <scale>-4.0</scale>
        </param>
 
        <param>
            <shortname>REFD_ON_ISOTHERMAL</shortname>
-           <table_info>NCEP</table_info>  
            <fixed_sfc1_type>isothermal</fixed_sfc1_type>
            <level>263.</level>
            <scale>-4.0</scale>
@@ -420,13 +451,7 @@
        </param>
 
        <param>
-           <shortname>MAX_MAXUVV_ON_SPEC_PRES_LVL_ABOVE_GRND_10-100hpa</shortname>
-           <table_info>NCEP</table_info>
-           <scale>-4.0</scale>
-       </param>
-
-       <param>
-           <shortname>MAX_MAXDVV_ON_SPEC_HGT_LVL_ABOVE_GRND_10-100hpa</shortname>
+           <shortname>MAX_MAXUVV_ON_ISOBARIC_SFC_100-1000hpa</shortname>
            <table_info>NCEP</table_info>
            <scale>-4.0</scale>
        </param>
@@ -479,17 +504,12 @@
 
        <param>
            <shortname>MAX_GRAUPEL_HAIL_DIAMETER_IN_COLUMN</shortname>
-           <scale>4.0</scale>
+           <scale>3.0</scale>
        </param>
 
        <param>
            <shortname>MAX_GRAUPEL_HAIL_DIAMETER_AT_LOWEST_LVL</shortname>
-           <scale>4.0</scale>
-       </param>
-
-       <param>
-           <shortname>GSD_HAILCAST_HAIL_DIAMETER</shortname>
-           <scale>4.0</scale>
+           <scale>3.0</scale>
        </param>
 
        <param>
@@ -590,13 +610,12 @@
        </param>
 
        <param>
-           <shortname>GSD_VIL_ON_ENTIRE_ATMOS</shortname>
-           <table_info>NCEP</table_info>
+           <shortname>VIL_ON_ENTIRE_ATMOS</shortname>
            <scale>6.0</scale>
        </param>
 
        <param>
-           <shortname>GSD_RADARVIL_ON_ENTIRE_ATMOS</shortname>
+           <shortname>TCOLP_ON_ENTIRE_ATMOS</shortname>
            <scale>6.0</scale>
        </param>
 
@@ -622,18 +641,16 @@
 
        <param>
            <shortname>GSD_REFL_ON_SPEC_HGT_LVL_ABOVE_GRND_1km</shortname>
-           <table_info>NCEP</table_info>
            <scale>-4.0</scale>
        </param>
 
        <param>
            <shortname>GSD_REFL_ON_SPEC_HGT_LVL_ABOVE_GRND_4km</shortname>
-           <table_info>NCEP</table_info>
            <scale>-4.0</scale>
        </param>
 
        <param>
-           <shortname>GSD_EXP_CEILING</shortname>
+           <shortname>PRES_ON_CLOUD_BASE</shortname>
            <scale>3.0</scale>
        </param>
 
@@ -780,6 +797,11 @@
        </param>
 
        <param>
+           <shortname>OBUKHOV_RECIPROCAL_ON_SURFACE</shortname>
+           <scale>3.0</scale>
+       </param>
+
+       <param>
            <shortname>GSD_RH_WRT_PRECIP_WATER_ON_ENTIRE_ATMOS</shortname>
            <table_info>NCEP</table_info>
            <scale>3.0</scale>
@@ -801,9 +823,34 @@
           <level>70000.</level>
           <scale>-5.0</scale>
        </param>
+<!--
+       <param>
+          <shortname>NON_NADIR_SBT123_ON_TOP_OF_ATMOS</shortname>
+          <scale>4.0</scale>
+       </param>
 
        <param>
+          <shortname>NON_NADIR_SBT124_ON_TOP_OF_ATMOS</shortname>
+          <scale>4.0</scale>
+       </param>
+
+       <param>
+          <shortname>SBT113_ON_TOP_OF_ATMOS</shortname>
+          <scale>4.0</scale>
+       </param>
+
+       <param>
+          <shortname>SBT114_ON_TOP_OF_ATMOS</shortname>
+          <scale>4.0</scale>
+       </param>
+-->
+       <param>
            <shortname>AOD_ON_ENTIRE_ATMOS_SINGLE_LYR</shortname>
+           <scale>5.0</scale>
+       </param>
+
+       <param>
+           <shortname>AOD_ON_SURFACE</shortname>
            <scale>5.0</scale>
        </param>
 
@@ -818,6 +865,35 @@
        </param>
 
        <param>
+           <shortname>HWP_ON_SURFACE</shortname>
+           <scale>5.0</scale>
+       </param>
+
+       <param>
+           <shortname>BIOMASS_BURNING_EMISSIONS</shortname>
+           <scale>5.0</scale>
+       </param>
+
+       <param>
+           <shortname>UGRD_ON_PLANETARY_BOUND_LYR</shortname>
+           <pname>UGRD</pname>
+           <scale>-4.0</scale>
+       </param>
+
+       <param>
+           <shortname>VGRD_ON_PLANETARY_BOUND_LYR</shortname>
+           <pname>VGRD</pname>
+           <scale>-4.0</scale>
+       </param>
+
+       <param>
+           <shortname>VRATE_ON_PLANETARY_BOUND_LYR</shortname>
+           <pname>VRATE</pname>
+           <table_info>NCEP</table_info>
+           <scale>3.0</scale>
+       </param>
+
+       <param>
            <shortname>TCOLW_ON_ENTIRE_ATMOS</shortname>
            <scale>5.0</scale>
        </param>
@@ -828,100 +904,14 @@
        </param>
 
        <param>
-           <shortname>EFSH_ON_EFBL</shortname>
-           <scale>-1.0</scale>
+           <shortname>MAX_REFC_ON_ENTIRE_ATMOS</shortname>
+           <scale>-4.0</scale>
        </param>
-
-       <param>
-           <shortname>EFSH_ON_EFTL</shortname>
-           <scale>-1.0</scale>
-       </param>
-
-       <param>
-           <shortname>ELMELT_ON_EFTL</shortname>
-           <scale>-1.0</scale>
-       </param>
-
-       <param>
-           <shortname>DOWNWARD_CAPE</shortname>
-           <pname>DCAPE</pname>
-           <table_info>NCEP</table_info>
-           <fixed_sfc1_type>spec_pres_above_grnd</fixed_sfc1_type>
-           <level>40000.</level>
-           <fixed_sfc2_type>spec_pres_above_grnd</fixed_sfc2_type>
-           <level2>0.</level2>
-           <scale>4.0</scale>
-       </param>
-
-       <param>
-           <shortname>UESH_ON_EFL</shortname>
-           <scale>-1.0</scale>
-       </param>
-
-       <param>
-           <shortname>UESH_ON_EQUIL_LVL</shortname>
-           <scale>-1.0</scale>
-       </param>
-
-       <param>
-           <shortname>VESH_ON_EFL</shortname>
-           <scale>-1.0</scale>
-       </param>
-
-       <param>
-           <shortname>VESH_ON_EQUIL_LVL</shortname>
-           <scale>-1.0</scale>
-       </param>
-
-       <param>
-           <shortname>ESHR_ON_EFL</shortname>
-           <scale>-1.0</scale>
-       </param>
-
-       <param>
-            <shortname>UEID_ON_EFL</shortname>
-            <scale>-1.0</scale>
-        </param>
- 
-        <param>
-            <shortname>VEID_ON_EFL</shortname>
-            <scale>-1.0</scale>
-        </param>
- 
-        <param>
-            <shortname>E3KH_ON_EFL</shortname>
-            <scale>-1.0</scale>
-        </param>
- 
-        <param>
-            <shortname>STPC_ON_EFL</shortname>
-            <scale>-1.0</scale>
-        </param>
- 
-        <param>
-            <shortname>SIGT_ON_EFL</shortname>
-            <scale>-1.0</scale>
-        </param>
-
-        <param>
-            <shortname>SCCP_ON_EFL</shortname>
-            <scale>-1.0</scale>
-        </param>
-
-         <param>
-            <shortname>SIGH_ON_EFL</shortname>
-            <scale>-1.0</scale>
-        </param>
-
-        <param>
-            <shortname>MLFC_ON_EFL</shortname>
-            <scale>-1.0</scale>
-        </param>
 
     </paramset>
 
     <paramset>
-    <datset>WRFPRS</datset>
+    <datset>POSTPRS</datset>
     <grid_num>4</grid_num>
     <sub_center>ncep_emc</sub_center>
     <version_no>v2003</version_no>
@@ -1051,23 +1041,44 @@
        </param>
 
        <param>
+          <shortname>NCWFA_ON_ISOBARIC_SFC</shortname>
+          <level>5000. 7500. 10000. 12500. 15000. 17500. 20000. 22500. 25000. 27500. 30000. 32500. 35000. 37500.
+ 40000. 42500. 45000. 47500. 50000. 52500. 55000. 57500. 60000. 62500. 65000. 67500. 70000. 72500. 75000.
+ 77500. 80000. 82500. 85000. 87500. 90000. 92500. 95000. 97500. 100000. 101320.</level>
+          <scale>3.0</scale>
+       </param>
+
+       <param>
+          <shortname>NCIFA_ON_ISOBARIC_SFC</shortname>
+          <level>5000. 7500. 10000. 12500. 15000. 17500. 20000. 22500. 25000. 27500. 30000. 32500. 35000. 37500.
+ 40000. 42500. 45000. 47500. 50000. 52500. 55000. 57500. 60000. 62500. 65000. 67500. 70000. 72500. 75000.
+ 77500. 80000. 82500. 85000. 87500. 90000. 92500. 95000. 97500. 100000. 101320.</level>
+          <scale>3.0</scale>
+       </param>
+
+       <param>
           <shortname>TSOIL_ON_DEPTH_BEL_LAND_SFC</shortname>
+          <scale_fact_fixed_sfc1>2</scale_fact_fixed_sfc1>
           <level>0. 1. 4. 10. 30. 60. 100. 160. 300.</level>
+          <scale_fact_fixed_sfc2>2</scale_fact_fixed_sfc2>
           <level2>0. 1. 4. 10. 30. 60. 100. 160. 300.</level2> 
           <scale>4.0</scale> 
        </param>
 
+
        <param>
           <shortname>SOILW_ON_DEPTH_BEL_LAND_SFC</shortname>
+          <scale_fact_fixed_sfc1>2</scale_fact_fixed_sfc1>
           <level>0. 1. 4. 10. 30. 60. 100. 160. 300.</level>
-          <level2>0. 1. 4. 10. 30. 60. 100. 160. 300.</level2>
+          <scale_fact_fixed_sfc2>2</scale_fact_fixed_sfc2>
+          <level2>0. 1. 4. 10. 30. 60. 100. 160. 300.</level2> 
           <scale>3.0</scale>
        </param>
 
     </paramset>
 
     <paramset>
-    <datset>WRFNAT</datset>
+    <datset>POSTNAT</datset>
     <grid_num>4</grid_num>
     <sub_center>ncep_emc</sub_center>
     <version_no>v2003</version_no>
@@ -1088,7 +1099,7 @@
           <shortname>PRES_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>6.0</scale>
        </param>
 
@@ -1096,7 +1107,7 @@
           <shortname>HGT_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39. 
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>-5.0</scale>
        </param>
 
@@ -1104,7 +1115,7 @@
           <shortname>TMP_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39. 
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>-4.0</scale>
        </param>
 
@@ -1112,7 +1123,7 @@
           <shortname>SPFH_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>4.0</scale>
        </param>
 
@@ -1120,7 +1131,7 @@
           <shortname>UGRD_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>-4.0</scale>
        </param>
 
@@ -1128,7 +1139,7 @@
           <shortname>VGRD_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>-4.0</scale>
        </param>
 
@@ -1136,7 +1147,7 @@
           <shortname>VVEL_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>-5.0</scale>
        </param>
 
@@ -1144,7 +1155,7 @@
           <shortname>CLMR_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>3.0</scale>
        </param>
 
@@ -1152,7 +1163,7 @@
           <shortname>ICMR_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>3.0</scale>
        </param>
 
@@ -1160,7 +1171,7 @@
           <shortname>RWMR_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>5.0</scale>
        </param>
 
@@ -1168,7 +1179,7 @@
           <shortname>SNMR_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>3.0</scale>
        </param>
 
@@ -1176,7 +1187,7 @@
           <shortname>GRLE_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>3.0</scale>
        </param>
 
@@ -1184,7 +1195,7 @@
           <shortname>NCCD_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39. 
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>3.0</scale>
        </param>
 
@@ -1192,7 +1203,7 @@
           <shortname>NCIP_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>3.0</scale>
        </param>
 
@@ -1200,15 +1211,23 @@
           <shortname>NCRAIN_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>5.0</scale>
+       </param>
+
+       <param>
+          <shortname>NCGRAUP_ON_HYBRID_LVL</shortname>
+          <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
+                 20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
+          <scale>3.0</scale>
        </param>
 
        <param>
           <shortname>NCWFA_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>3.0</scale> 
        </param>
 
@@ -1216,23 +1235,39 @@
           <shortname>NCIFA_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>3.0</scale> 
+       </param>
+
+       <param>
+          <shortname>REFD_ON_HYBRID_LVL</shortname>
+          <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
+                 20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
+          <scale>3.0</scale>
        </param>
 
        <param>
           <shortname>TKE_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
-          <scale>-2.0</scale>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
+          <scale>3.0</scale>
+       </param>
+
+       <param>
+          <shortname>MIXL_ON_HYBRID_LVL</shortname>
+          <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
+                 20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
+          <scale>3.0</scale>
        </param>
 
        <param>
           <shortname>FRACCC_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39. 
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>3.0</scale>
        </param>
 
@@ -1240,14 +1275,26 @@
           <shortname>SMOKE_ON_HYBRID_LVL</shortname>
           <level>1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19.
                  20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39.
-                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50.</level>
+                 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59.</level>
           <scale>6.0</scale>
        </param>
 
        <param>
+          <shortname>TSOIL_ON_DEPTH_BEL_LAND_SFC</shortname>
+          <scale_fact_fixed_sfc1>2</scale_fact_fixed_sfc1>
+          <level>0. 1. 4. 10. 30. 60. 100. 160. 300.</level>
+          <scale_fact_fixed_sfc2>2</scale_fact_fixed_sfc2>
+          <level2>0. 1. 4. 10. 30. 60. 100. 160. 300.</level2> 
+          <scale>4.0</scale> 
+       </param>
+
+
+       <param>
           <shortname>SOILW_ON_DEPTH_BEL_LAND_SFC</shortname>
-          <level>0. 1.</level>
-          <level2>0. 1.</level2>
+          <scale_fact_fixed_sfc1>2</scale_fact_fixed_sfc1>
+          <level>0. 1. 4. 10. 30. 60. 100. 160. 300.</level>
+          <scale_fact_fixed_sfc2>2</scale_fact_fixed_sfc2>
+          <level2>0. 1. 4. 10. 30. 60. 100. 160. 300.</level2> 
           <scale>3.0</scale>
        </param>
 
