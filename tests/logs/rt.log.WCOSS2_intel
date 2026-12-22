@@ -1,6 +1,6 @@
 ===== Start of UPP Regression Testing Log =====
 UPP Hash Tested:
-39b0553efafce66939a74ec3e2807dcd1ec528cb
+4d16870ce50453a87bd6d5a3544fc8e86fca9b31
 
 Submodule hashes:
  68953f566b4d728b9ecf9a352c56e2aaeec6d8ec sorc/libIFI.fd (fip_v2.0.0-39-g68953f5)
@@ -9,62 +9,62 @@ Submodule hashes:
 Run directory: /lfs/h2/emc/ptmp/Benjamin.Blake/upp-WCOSS2
 Baseline directory: /lfs/h2/emc/vpppg/noscrub/wen.meng/test_suite
 
-Total runtime: 00h:22m:23s
-Test Date: 20261217 19:42:19
+Total runtime: 00h:21m:51s
+Test Date: 20261222 15:47:52
 Summary Results:
 
-12/17 19:28:16Z -sfs test: your new post executable generates bit-identical sfs.t00z.master.grb2f060 as the develop branch
-12/17 19:28:49Z -aigfs test: your new post executable generates bit-identical aigfs.t18z.pres.f084.grib2 as the develop branch
-12/17 19:28:49Z -aigfs test: your new post executable generates bit-identical aigfs.t18z.sfc.f084.grib2 as the develop branch
-12/17 19:28:49Z -aqm test: your new post executable generates bit-identical CMAQ08.tm00 as the develop branch
-12/17 19:29:07Z -3drtma test: your new post executable generates bit-identical POSTNAT.GrbF00 as the develop branch
-12/17 19:29:09Z -3drtma test: your new post executable generates bit-identical POSTTWO.GrbF00 as the develop branch
-12/17 19:29:12Z -3drtma test: your new post executable generates bit-identical POSTPRS.GrbF00 as the develop branch
-12/17 19:29:13Z -gefsv12 test: your new post executable generates bit-identical geaer.t00z.master.grb2f060 as the develop branch
-12/17 19:29:38Z -hrrr_ifi test: your new post executable generates bit-identical IFIFIP.GrbF10 as the develop branch
-12/17 19:29:39Z -gefsv13 test: your new post executable generates bit-identical gefs.t00z.master.grb2f009 as the develop branch
-12/17 19:29:41Z -hafs test: your new post executable generates bit-identical HURPRS42.tm00 as the develop branch
-12/17 19:29:47Z -dafs test: your new post executable generates bit-identical AVIATION.GrbF08 as the develop branch
-12/17 19:29:48Z -dafs test: your new post executable generates bit-identical IFIFIP.GrbF08 as the develop branch
-12/17 19:29:50Z -rap test: your new post executable generates bit-identical WRFPRS.GrbF06 as the develop branch
-12/17 19:29:51Z -rap test: your new post executable generates bit-identical WRFNAT.GrbF06 as the develop branch
-12/17 19:29:58Z -mpas test: your new post executable generates bit-identical POSTNAT06.tm00 as the develop branch
-12/17 19:30:03Z -mpas test: your new post executable generates bit-identical POSTPRS06.tm00 as the develop branch
-12/17 19:30:04Z -mpas test: your new post executable generates bit-identical POSTTWO06.tm00 as the develop branch
-12/17 19:30:26Z -mpas_rrfs_ifi test: your new post executable generates bit-identical IFIFIP.GrbF12 as the develop branch
-12/17 19:31:14Z -hrrr test: your new post executable generates bit-identical WRFTWO.GrbF10 as the develop branch
-12/17 19:31:16Z -hrrr test: your new post executable generates bit-identical WRFPRS.GrbF10 as the develop branch
-12/17 19:31:18Z -hrrr test: your new post executable generates bit-identical WRFNAT.GrbF10 as the develop branch
-12/17 19:32:25Z -gcafs test: your new post executable generates bit-identical GFSPRS.GrbF60 as the develop branch
-12/17 19:32:28Z -gcafs test: your new post executable generates bit-identical GFSFLX.GrbF60 as the develop branch
-12/17 19:32:37Z -mpas_hfip test: your new post executable generates bit-identical NATLEV.GrbF48 as the develop branch
-12/17 19:32:43Z -mpas_hfip test: your new post executable generates bit-identical PRSLEV.GrbF48 as the develop branch
-12/17 19:32:46Z -mpas_hfip test: your new post executable generates bit-identical 2DFLD.GrbF48 as the develop branch
-12/17 19:35:04Z -wafs test: your new post executable generates bit-identical GFSPRS.GrbF06 as the develop branch
-12/17 19:40:33Z -gfs test: your new post executable generates bit-identical gfs.t00z.master.f012.grib2 as the develop branch
-12/17 19:40:34Z -gfs test: your new post executable generates bit-identical gfs.t00z.sflux.f012.grib2 as the develop branch
-12/17 19:40:35Z -gfs test: your new post executable generates bit-identical gfs.t00z.master-goes.f012.grib2 as the develop branch
-12/17 19:40:49Z -rrfs test: your new post executable generates bit-identical PRSLEV36.tm00 as the develop branch
-12/17 19:41:07Z -rrfs test: your new post executable generates bit-identical NATLEV36.tm00 as the develop branch
-12/17 19:41:15Z -rrfs test: your new post executable generates bit-identical 2DFLD36.tm00 as the develop branch
-12/17 19:28:40Z -Runtime: sfs_test 00:00:48 -- baseline 00:00:50
-12/17 19:29:17Z -Runtime: aqm_test 00:01:22 -- baseline 00:01:00
-12/17 19:29:21Z -Runtime: aigfs_test 00:01:05 -- baseline 00:01:00
-12/17 19:29:41Z -Runtime: gefsv12_test 00:01:17 -- baseline 00:01:20
-12/17 19:30:02Z -Runtime: gefsv13_test 00:02:05 -- baseline 00:02:00
-12/17 19:30:06Z -Runtime: rap_test 00:02:07 -- baseline 00:02:00
-12/17 19:31:47Z -Runtime: hrrr_test 00:03:35 -- baseline 00:03:40
-12/17 19:31:51Z -Runtime: hafs_test 00:01:42 -- baseline 00:02:00
-12/17 19:31:56Z -Runtime: 3drtma_test 00:01:45 -- baseline 00:02:00
-12/17 19:32:00Z -Runtime: mpas_test 00:02:08 -- baseline 00:02:40
-12/17 19:33:09Z -Runtime: mpas_hfip.test 00:04:48 -- baseline 00:05:00
-12/17 19:33:14Z -Runtime: gcafs_test 00:04:39 -- baseline 00:05:30
-12/17 19:41:55Z -Runtime: rrfs_test 00:13:04 -- baseline 00:10:00
-12/17 19:41:59Z -Runtime: gfs_test 00:12:24 -- baseline 00:15:00
-12/17 19:42:04Z -Runtime: hrrr_ifi_test 00:01:46 -- baseline 00:02:00
-12/17 19:42:08Z -Runtime: mpas_rrfs_ifi_test 00:02:36 -- baseline 00:03:00
-12/17 19:42:13Z -Runtime: dafs_test 00:01:51 -- baseline 00:02:00
-12/17 19:42:17Z -Runtime: wafs_test 00:07:06 -- baseline 00:07:00
+12/22 15:34:08Z -sfs test: your new post executable generates bit-identical sfs.t00z.master.grb2f060 as the develop branch
+12/22 15:34:22Z -aigfs test: your new post executable generates bit-identical aigfs.t18z.pres.f084.grib2 as the develop branch
+12/22 15:34:23Z -aigfs test: your new post executable generates bit-identical aigfs.t18z.sfc.f084.grib2 as the develop branch
+12/22 15:34:25Z -aqm test: your new post executable generates bit-identical CMAQ08.tm00 as the develop branch
+12/22 15:34:38Z -gefsv12 test: your new post executable generates bit-identical geaer.t00z.master.grb2f060 as the develop branch
+12/22 15:35:01Z -hrrr_ifi test: your new post executable generates bit-identical IFIFIP.GrbF10 as the develop branch
+12/22 15:35:16Z -3drtma test: your new post executable generates bit-identical POSTNAT.GrbF00 as the develop branch
+12/22 15:35:18Z -gefsv13 test: your new post executable generates bit-identical gefs.t00z.master.grb2f009 as the develop branch
+12/22 15:35:19Z -rap test: your new post executable generates bit-identical WRFPRS.GrbF06 as the develop branch
+12/22 15:35:20Z -3drtma test: your new post executable generates bit-identical POSTTWO.GrbF00 as the develop branch
+12/22 15:35:22Z -dafs test: your new post executable generates bit-identical AVIATION.GrbF08 as the develop branch
+12/22 15:35:22Z -rap test: your new post executable generates bit-identical WRFNAT.GrbF06 as the develop branch
+12/22 15:35:24Z -dafs test: your new post executable generates bit-identical IFIFIP.GrbF08 as the develop branch
+12/22 15:35:24Z -3drtma test: your new post executable generates bit-identical POSTPRS.GrbF00 as the develop branch
+12/22 15:35:28Z -mpas test: your new post executable generates bit-identical POSTNAT06.tm00 as the develop branch
+12/22 15:35:30Z -hafs test: your new post executable generates bit-identical HURPRS42.tm00 as the develop branch
+12/22 15:35:40Z -mpas test: your new post executable generates bit-identical POSTPRS06.tm00 as the develop branch
+12/22 15:35:44Z -mpas test: your new post executable generates bit-identical POSTTWO06.tm00 as the develop branch
+12/22 15:36:12Z -mpas_rrfs_ifi test: your new post executable generates bit-identical IFIFIP.GrbF12 as the develop branch
+12/22 15:36:53Z -hrrr test: your new post executable generates bit-identical WRFTWO.GrbF10 as the develop branch
+12/22 15:37:02Z -hrrr test: your new post executable generates bit-identical WRFPRS.GrbF10 as the develop branch
+12/22 15:37:07Z -hrrr test: your new post executable generates bit-identical WRFNAT.GrbF10 as the develop branch
+12/22 15:38:53Z -mpas_hfip test: your new post executable generates bit-identical NATLEV.GrbF48 as the develop branch
+12/22 15:39:02Z -mpas_hfip test: your new post executable generates bit-identical PRSLEV.GrbF48 as the develop branch
+12/22 15:39:06Z -mpas_hfip test: your new post executable generates bit-identical 2DFLD.GrbF48 as the develop branch
+12/22 15:40:02Z -wafs test: your new post executable generates bit-identical GFSPRS.GrbF06 as the develop branch
+12/22 15:40:14Z -gcafs test: your new post executable generates bit-identical GFSPRS.GrbF60 as the develop branch
+12/22 15:40:19Z -gcafs test: your new post executable generates bit-identical GFSFLX.GrbF60 as the develop branch
+12/22 15:45:43Z -gfs test: your new post executable generates bit-identical gfs.t00z.master.f012.grib2 as the develop branch
+12/22 15:45:47Z -gfs test: your new post executable generates bit-identical gfs.t00z.sflux.f012.grib2 as the develop branch
+12/22 15:45:47Z -gfs test: your new post executable generates bit-identical gfs.t00z.master-goes.f012.grib2 as the develop branch
+12/22 15:46:08Z -rrfs test: your new post executable generates bit-identical PRSLEV36.tm00 as the develop branch
+12/22 15:46:48Z -rrfs test: your new post executable generates bit-identical NATLEV36.tm00 as the develop branch
+12/22 15:46:57Z -rrfs test: your new post executable generates bit-identical 2DFLD36.tm00 as the develop branch
+12/22 15:34:29Z -Runtime: sfs_test 00:00:57 -- baseline 00:00:50
+12/22 15:34:50Z -Runtime: aqm_test 00:01:16 -- baseline 00:01:00
+12/22 15:34:54Z -Runtime: aigfs_test 00:01:13 -- baseline 00:01:00
+12/22 15:34:59Z -Runtime: gefsv12_test 00:01:31 -- baseline 00:01:20
+12/22 15:35:37Z -Runtime: gefsv13_test 00:02:08 -- baseline 00:02:00
+12/22 15:35:41Z -Runtime: rap_test 00:02:13 -- baseline 00:02:00
+12/22 15:37:39Z -Runtime: hrrr_test 00:03:59 -- baseline 00:03:40
+12/22 15:37:43Z -Runtime: hafs_test 00:02:20 -- baseline 00:02:00
+12/22 15:37:48Z -Runtime: 3drtma_test 00:02:14 -- baseline 00:02:00
+12/22 15:37:52Z -Runtime: mpas_test 00:02:34 -- baseline 00:02:40
+12/22 15:39:33Z -Runtime: mpas_hfip.test 00:05:57 -- baseline 00:05:00
+12/22 15:40:42Z -Runtime: gcafs_test 00:07:08 -- baseline 00:05:30
+12/22 15:47:29Z -Runtime: rrfs_test 00:13:54 -- baseline 00:10:00
+12/22 15:47:34Z -Runtime: gfs_test 00:12:38 -- baseline 00:15:00
+12/22 15:47:38Z -Runtime: hrrr_ifi_test 00:01:50 -- baseline 00:02:00
+12/22 15:47:42Z -Runtime: mpas_rrfs_ifi_test 00:03:04 -- baseline 00:03:00
+12/22 15:47:47Z -Runtime: dafs_test 00:02:13 -- baseline 00:02:00
+12/22 15:47:51Z -Runtime: wafs_test 00:06:48 -- baseline 00:07:00
 Check tests:
 ['sfs', 'aqm', 'aigfs', 'gefsv12', 'gefsv13', 'rap', 'hrrr', 'hafs', '3drtma', 'mpas', 'mpas_hfip', 'gcafs', 'rrfs', 'gfs', 'hrrr_ifi', 'mpas_rrfs_ifi', 'dafs', 'wafs']
 No changes in test results detected.
