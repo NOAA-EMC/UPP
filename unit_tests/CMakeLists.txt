@@ -117,6 +117,9 @@ create_test(test_calwxt_bourg)
 create_test(test_get_postfilename)
 create_test(test_otlift)
 create_test(test_alloc_dealloc)
+create_test(test_mxwind)
+create_test(test_rsearch1)
+create_test(test_tpause)
 
 configure_file(${PROJECT_SOURCE_DIR}/fix/hires_micro_lookup.dat
                ${CMAKE_CURRENT_BINARY_DIR}/eta_micro_lookup.dat COPYONLY)
