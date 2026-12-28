@@ -35,8 +35,8 @@ postmsg "$logfile" "$msg"
 export POSTGPEXEC=${svndir}/exec/upp.x
 
 # specify forecast start time and hour
-export startdate=2024052700
-export fhr=06
+export startdate=2024050600
+export fhr=03
 export tmmark=tm00
 
 # specify your running and output directory
