@@ -55,8 +55,7 @@ export HH=`echo ${NEWDATE} | cut -c9-10`
 cat > itag <<EOF
 &model_inputs
 fileName='$homedir/data_in/mpas/mpassit.${YY}-${MM}-${DD}_${HH}.00.00.nc'
-fileNameFlux='$homedir/data_in/mpas/mpassit.${YY}-${MM}-${DD}_${HH}.00.00.nc'
-IOFORM='netcdfpara'
+IOFORM='netcdf'
 grib='grib2'
 DateStr='${YY}-${MM}-${DD}_${HH}:00:00'
 MODELNAME='RAPR'
