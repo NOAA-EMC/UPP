@@ -2141,17 +2141,13 @@
      if(debugprint)print*,'sample ',VarName,' = ',avgtcdc(isa,jsa)
 
 ! Calculate (or otherwise retrieve??) the cosine of the solar zenith angle
-      call w3fs13(idat(3),idat(1),idat(2),jdn)
-!$omp parallel do private(i,j,sun_zenith,sun_azimuth,temp)
+!$omp parallel do private(i,j)
       do j=jsta,jend
         do i=ista,iend
-          call zensun(jdn,float(idat(4)),gdlat(i,j),gdlon(i,j),pi,sun_zenith,sun_azimuth)
-          temp = sun_zenith/rtd
-          czen(i,j)   = cos(temp)
-          CZMEAN(i,j) = CZEN(i,j)
-        enddo
-      enddo
-      if(debugprint)print*,'sample zenith angle = ',acos(czen(ii,jj))*rtd
+          CZEN ( i, j ) = 1.0
+          CZMEAN ( i, j ) = CZEN ( i, j )
+        end do
+      end do
 
 ! maximum snow albedo in fraction using nemsio
       VarName='snoalb'

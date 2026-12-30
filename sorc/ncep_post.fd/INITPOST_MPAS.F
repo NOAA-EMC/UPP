@@ -2704,27 +2704,12 @@ endif  ! 1==2
 
 ! ncar wrf does not output zenith angle so make czen=czmean so that
 ! RSWIN can be output normally in SURFCE
-      IF(MODELNAME /= 'RAPR')THEN
        do j = jsta_2l, jend_2u
         do i = 1, im
              CZEN ( i, j ) = 1.0
              CZMEAN ( i, j ) = CZEN ( i, j )
         end do
        end do
-      ELSE
-
-        call w3fs13(idat(3),idat(1),idat(2),jdn)
-        do j=jsta,jend
-         do i=1,im
-             call zensun(jdn,float(idat(4)),gdlat(i,j),gdlon(i,j)     &
-               ,pi,sun_zenith,sun_azimuth)
-             temp=sun_zenith/rtd
-             czen(i,j)=cos(temp)
-             CZMEAN ( i, j ) = CZEN ( i, j )
-         end do
-        end do
-        if (me==0) print*,'sample RAPR zenith angle=',acos(czen(ii,jj))*rtd
-      ENDIF
 
 ! Get information related to map projection, grid spacing, etc.
       call ext_ncd_get_dom_ti_integer(DataHandle,'MAP_PROJ',itmp,      &
