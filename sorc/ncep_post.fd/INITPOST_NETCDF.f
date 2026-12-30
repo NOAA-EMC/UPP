@@ -71,6 +71,7 @@
 !> 2026-03-09 | Eric James    | Add reading in of total dust emissions.
 !> 2026-10-02 | Wen Meng      | Replace sm with landfrac to mask all land grids for sice
 !> 2026-10-20 | Ben Blake     | Add annual min/max vegetation fraction
+!> 2026-12-30 | Eric James    | Get rid of unnecessary solar zenith angle calculation
 !>
 !> @author Hui-Ya Chuang @date 2016-03-04
 !----------------------------------------------------------------------
@@ -2141,17 +2142,13 @@
      if(debugprint)print*,'sample ',VarName,' = ',avgtcdc(isa,jsa)
 
 ! Calculate (or otherwise retrieve??) the cosine of the solar zenith angle
-      call w3fs13(idat(3),idat(1),idat(2),jdn)
-!$omp parallel do private(i,j,sun_zenith,sun_azimuth,temp)
+!$omp parallel do private(i,j)
       do j=jsta,jend
         do i=ista,iend
-          call zensun(jdn,float(idat(4)),gdlat(i,j),gdlon(i,j),pi,sun_zenith,sun_azimuth)
-          temp = sun_zenith/rtd
-          czen(i,j)   = cos(temp)
-          CZMEAN(i,j) = CZEN(i,j)
-        enddo
-      enddo
-      if(debugprint)print*,'sample zenith angle = ',acos(czen(ii,jj))*rtd
+          CZEN ( i, j ) = 1.0
+          CZMEAN ( i, j ) = CZEN ( i, j )
+        end do
+      end do
 
 ! maximum snow albedo in fraction using nemsio
       VarName='snoalb'

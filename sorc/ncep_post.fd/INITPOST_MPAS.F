@@ -46,8 +46,9 @@
 !>                           | emissions, FRP, and hourly wildfire potential for MPAS
 !> 2026-07-21 | Eric James   | Update reading of AOD for MPAS: AOD is output as a 2D variable from MPAS/MPASSIT.  
 !>                           | Also add outputting of second Mie-based AOD output for testing in MPAS
-!> 2027-09-22 | Eric James   | Read in dust and coarse dust from MPAS in order to allow correct 
+!> 2026-09-22 | Eric James   | Read in dust and coarse dust from MPAS in order to allow correct 
 !>                             calculation of aerosol layer heights.
+!> 2026-12-30 | Eric James   | Get rid of unnecessary solar zenith angle calculation
 
 !> @author Jaymes Kenyon (GSL) @date 2024-08-14
 
@@ -2704,27 +2705,12 @@ endif  ! 1==2
 
 ! ncar wrf does not output zenith angle so make czen=czmean so that
 ! RSWIN can be output normally in SURFCE
-      IF(MODELNAME /= 'RAPR')THEN
        do j = jsta_2l, jend_2u
         do i = 1, im
              CZEN ( i, j ) = 1.0
              CZMEAN ( i, j ) = CZEN ( i, j )
         end do
        end do
-      ELSE
-
-        call w3fs13(idat(3),idat(1),idat(2),jdn)
-        do j=jsta,jend
-         do i=1,im
-             call zensun(jdn,float(idat(4)),gdlat(i,j),gdlon(i,j)     &
-               ,pi,sun_zenith,sun_azimuth)
-             temp=sun_zenith/rtd
-             czen(i,j)=cos(temp)
-             CZMEAN ( i, j ) = CZEN ( i, j )
-         end do
-        end do
-        if (me==0) print*,'sample RAPR zenith angle=',acos(czen(ii,jj))*rtd
-      ENDIF
 
 ! Get information related to map projection, grid spacing, etc.
       call ext_ncd_get_dom_ti_integer(DataHandle,'MAP_PROJ',itmp,      &
