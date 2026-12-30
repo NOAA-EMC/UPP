@@ -71,6 +71,7 @@
 !> 2026-03-09 | Eric James    | Add reading in of total dust emissions.
 !> 2026-10-02 | Wen Meng      | Replace sm with landfrac to mask all land grids for sice
 !> 2026-10-20 | Ben Blake     | Add annual min/max vegetation fraction
+!> 2026-12-30 | Eric James    | Get rid of unnecessary solar zenith angle calculation
 !>
 !> @author Hui-Ya Chuang @date 2016-03-04
 !----------------------------------------------------------------------

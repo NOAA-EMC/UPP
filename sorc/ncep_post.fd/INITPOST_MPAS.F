@@ -46,8 +46,9 @@
 !>                           | emissions, FRP, and hourly wildfire potential for MPAS
 !> 2026-07-21 | Eric James   | Update reading of AOD for MPAS: AOD is output as a 2D variable from MPAS/MPASSIT.  
 !>                           | Also add outputting of second Mie-based AOD output for testing in MPAS
-!> 2027-09-22 | Eric James   | Read in dust and coarse dust from MPAS in order to allow correct 
+!> 2026-09-22 | Eric James   | Read in dust and coarse dust from MPAS in order to allow correct 
 !>                             calculation of aerosol layer heights.
+!> 2026-12-30 | Eric James   | Get rid of unnecessary solar zenith angle calculation
 
 !> @author Jaymes Kenyon (GSL) @date 2024-08-14
 
