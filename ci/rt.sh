@@ -366,13 +366,13 @@ if [[ ${machine} != "WCOSS2" ]]; then
    
    cd $svndir/ci/jobs-dev
 
-   source machine.sh
    source test.sh
    source atparse.sh
 
    for test in ${test_list}
    do
       set_global
+      source machine.sh
       ${test}
       atparse < run_post_${test}_template.sh > run_post_${test}_${machine}.sh
    done
