@@ -94,7 +94,7 @@ check_for_dash() {
 }
 
 # Space required at start and and of string for pattern matching in check_valid_tests
-valid_tests=' sfs aqm aigfs gefsv12 gefsv13 rap hrrr hafs 3drtma mpas mpas_hfip gcafs rrfs gfs '
+valid_tests=' sfs aqm aigfs gefsv12 gefsv13 rap hrrr hafs mpas gcafs rrfs gfs '
 
 check_valid_tests() {
    local tests=${@}
@@ -366,13 +366,13 @@ if [[ ${machine} != "WCOSS2" ]]; then
    
    cd $svndir/ci/jobs-dev
 
-   source machine.sh
    source test.sh
    source atparse.sh
 
    for test in ${test_list}
    do
       set_global
+      source machine.sh
       ${test}
       atparse < run_post_${test}_template.sh > run_post_${test}_${machine}.sh
    done

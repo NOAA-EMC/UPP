@@ -38,8 +38,8 @@ postmsg "$logfile" "$msg"
 export POSTGPEXEC=${svndir}/exec/upp.x
 
 # specify forecast start time and hour for running your post job
-export startdate=2026092806
-export fhr=12
+export startdate=2024050600
+export fhr=03
 
 # specify your running and output directory
 export DATA=$rundir/mpas_rrfs_ifi_${startdate}
@@ -54,9 +54,8 @@ export HH=`echo ${NEWDATE} | cut -c9-10`
 
 cat > itag <<EOF
 &model_inputs
-fileName='$homedir/data_in/mpas_rrfs_ifi/mpassit.${YY}-${MM}-${DD}_${HH}.00.00.nc'
-fileNameFlux='$homedir/data_in/mpas_rrfs_ifi/mpassit.${YY}-${MM}-${DD}_${HH}.00.00.nc'
-IOFORM='netcdfpara'
+fileName='$homedir/data_in/mpas/mpassit.${YY}-${MM}-${DD}_${HH}.00.00.nc'
+IOFORM='netcdf'
 grib='grib2'
 DateStr='${YY}-${MM}-${DD}_${HH}:00:00'
 MODELNAME='RAPR'
